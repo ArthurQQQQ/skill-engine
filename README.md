@@ -4,7 +4,7 @@
 
 Skill Editor is a local workspace for choosing, comparing, and maintaining Agent Skills. Browse your library, inspect what overlaps, and prepare a specific version for the Agent you use.
 
-[Download the current source ZIP](skill-editor-agent-workbench-2026-11-26.zip)
+[Download the November 28 source ZIP](skill-editor-agent-workbench-2026-11-28.zip) · [SHA-256](skill-editor-agent-workbench-2026-11-28.zip.sha256)
 
 ## What you can do today
 
@@ -19,13 +19,13 @@ The relationship view includes reviewed evidence and static checks. Choosing whi
 
 ## Candoki catalog installation
 
-The November 26 source includes the Candoki website, its pinned GitHub catalog, and the Skill Editor companion installer. Run the included Candoki site and Skill Editor on the same device, then use **Install on this device** to preview and verify the selected version. Candoki build instructions are inside the source ZIP in `candoki/README.md`. The live site is deployed separately.
+The November 28 snapshot includes the Candoki v10 website source, its pinned catalog, the matching Skill Editor companion, and the Codex Skill Finder source and marketplace package. Start the companion and choose **Install on this device** on a reviewed release to inspect its exact version before confirming. Build instructions are in `candoki/README.md` and the plugin setup is in `candoki/docs/codex-skill-finder.md` inside the ZIP. [Live Candoki](https://candoki.com) · [Companion download](https://candoki.com/downloads/candoki-skill-editor-2026-11-28.zip) · [Codex plugin download](https://candoki.com/downloads/candoki-skill-finder-marketplace-0.1.0.zip)
 
 ## What we verified
 
 The November 9, 2026 release passed 258 backend and 33 frontend checks. Desktop and mobile checks covered Agent selection, local search, previews, and preflight. An isolated run installed version A, updated to B, and restored A.
 
-The Candoki installer was also verified with one real Codex installation and an isolated update and rollback. Broader host behavior, task quality gains, and model compatibility still need task-level evidence.
+The v10 candidate passed 76 Node/SQLite tests, 301 companion tests, and 13 browser acceptance groups. The official catalog's reviewed Theme Factory release installed in an isolated workspace, where Codex discovered the matching definition. Skill Finder also completed a real Codex catalog query. GitHub sign-in and moderation still need production configuration and live acceptance. Running a task with the installed Skill and verifying its output are separate checks.
 
 ## Run locally
 

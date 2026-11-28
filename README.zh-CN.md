@@ -4,7 +4,7 @@
 
 Skill Editor 是一个本地 Agent 技能工作台。你可以查找、比较和维护技能，了解哪些用途有重叠，再把选好的版本交付给指定 Agent。
 
-[下载当前完整源码 ZIP](skill-editor-agent-workbench-2026-11-26.zip)
+[下载 11 月 28 日完整源码 ZIP](skill-editor-agent-workbench-2026-11-28.zip) · [SHA-256](skill-editor-agent-workbench-2026-11-28.zip.sha256)
 
 ## 现在能做什么
 
@@ -19,13 +19,13 @@ Skill Editor 是一个本地 Agent 技能工作台。你可以查找、比较和
 
 ## Candoki 目录安装
 
-11 月 26 日源码包包含 Candoki 网站、固定版本的 GitHub 目录和 Skill Editor 本机安装器。在同一设备上运行包内的 Candoki 网站和 Skill Editor，然后点 **Install on this device** 预览并核验选中版本。构建说明位于源码包的 `candoki/README.md`。正式站独立部署。
+11 月 28 日源码包包含 Candoki v10 网站源码、固定版本目录、配套的 Skill Editor 伴侣，以及 Codex Skill Finder 的源码与 Marketplace 安装包。启动伴侣，在已审核版本页点 **Install on this device**，核对版本与目标后再确认。包内 `candoki/README.md` 提供构建说明，`candoki/docs/codex-skill-finder.md` 提供插件安装步骤。[Candoki 正式站](https://candoki.com) · [伴侣下载](https://candoki.com/downloads/candoki-skill-editor-2026-11-28.zip) · [Codex 插件下载](https://candoki.com/downloads/candoki-skill-finder-marketplace-0.1.0.zip)
 
 ## 已验证的使用效果
 
 2026 年 11 月 9 日版通过 258 项后端和 33 项前端检查。桌面和手机均检查了 Agent 选择、本地搜索、版本预览和安装预检。隔离环境走通了安装 A、更新 B、恢复 A。
 
-Candoki 安装器另完成一次真实 Codex 安装，以及隔离环境的更新与回滚验收。其他宿主的实际运行表现、任务质量提升和模型兼容性仍需按任务核对。
+v10 通过 76 项 Node／SQLite 回归、301 项伴侣测试和 13 组浏览器验收。正式目录中的 Theme Factory 固定版本已在隔离目录安装，Codex 发现了匹配的定义。Skill Finder 也完成了一次真实 Codex 目录查询。GitHub 登录与审核仍待生产配置和正式验收。已安装 Skill 的实际调用与任务产物另行验证。
 
 ## 本机运行
 
