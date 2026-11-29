@@ -4,7 +4,7 @@
 
 Skill Editor 是一个本地 Agent 技能工作台。你可以查找、比较和维护技能，了解哪些用途有重叠，再把选好的版本交付给指定 Agent。
 
-[下载 11 月 28 日完整源码 ZIP](skill-editor-agent-workbench-2026-11-28.zip) · [SHA-256](skill-editor-agent-workbench-2026-11-28.zip.sha256)
+[下载 Candoki v11 完整源码 ZIP](skill-editor-agent-workbench-2026-11-29.zip) · [SHA-256](skill-editor-agent-workbench-2026-11-29.zip.sha256) · [上一版 v10 快照](skill-editor-agent-workbench-2026-11-28.zip)
 
 ## 现在能做什么
 
@@ -19,7 +19,7 @@ Skill Editor 是一个本地 Agent 技能工作台。你可以查找、比较和
 
 ## Candoki 目录安装
 
-11 月 28 日源码包包含 Candoki v10 网站源码、固定版本目录、配套的 Skill Editor 伴侣，以及 Codex Skill Finder 的源码与 Marketplace 安装包。包内 `candoki/README.md` 提供构建说明，`candoki/docs/codex-skill-finder.md` 提供插件安装步骤。[伴侣下载](https://candoki.com/downloads/candoki-skill-editor-2026-11-28.zip) · [Codex 插件下载](https://candoki.com/downloads/candoki-skill-finder-marketplace-0.1.0.zip)
+11 月 29 日源码包包含 Candoki v11 网站源码、固定版本目录、配套的 Skill Editor 伴侣和 Codex Skill Finder 0.1.1。包内 `candoki/README.md` 提供构建说明，`candoki/docs/codex-skill-finder.md` 提供插件安装步骤。[伴侣下载](https://candoki.com/downloads/candoki-skill-editor-2026-11-29.zip) · [Codex 插件下载](https://candoki.com/downloads/candoki-skill-finder-marketplace-0.1.1.zip)
 
 在解压后的 `skill-engine` 目录中，用 Python 3.9 或更高版本启动本机伴侣。
 
@@ -33,7 +33,7 @@ python3 -m skill_editor.server --port 8766
 
 2026 年 11 月 9 日版通过 258 项后端和 33 项前端检查。桌面和手机均检查了 Agent 选择、本地搜索、版本预览和安装预检。隔离环境走通了安装 A、更新 B、恢复 A。
 
-v10 通过 76 项 Node／SQLite 回归、301 项伴侣测试和 13 组浏览器验收。正式目录中的 Theme Factory 固定版本已在隔离目录安装，Codex 发现了匹配的定义。Skill Finder 也完成了一次真实 Codex 目录查询。GitHub 登录与审核仍待生产配置和正式验收。已安装 Skill 的实际调用与任务产物另行验证。
+v11 通过 83 项 Node／SQLite 回归、26 项站点 Python 测试和 301 项伴侣 Python 测试。真实 Codex 在隔离目录发现了已审核的 Theme Factory 固定版本，Skill Finder 也完成了真实目录查询。本次 Sort a list 对照的三组产物均通过，两个含 Skill 的组都有固定定义的读取证据。GitHub 登录与审核仍待生产配置和正式验收。[已发布的对照结果](https://candoki.com/?skill=sort-a-list&version=1.0.0)
 
 ## 本机运行
 

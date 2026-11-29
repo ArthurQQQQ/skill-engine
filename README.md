@@ -4,7 +4,7 @@
 
 Skill Editor is a local workspace for choosing, comparing, and maintaining Agent Skills. Browse your library, inspect what overlaps, and prepare a specific version for the Agent you use.
 
-[Download the November 28 source ZIP](skill-editor-agent-workbench-2026-11-28.zip) · [SHA-256](skill-editor-agent-workbench-2026-11-28.zip.sha256)
+[Download the Candoki v11 source ZIP](skill-editor-agent-workbench-2026-11-29.zip) · [SHA-256](skill-editor-agent-workbench-2026-11-29.zip.sha256) · [Previous v10 snapshot](skill-editor-agent-workbench-2026-11-28.zip)
 
 ## What you can do today
 
@@ -19,7 +19,7 @@ The relationship view includes reviewed evidence and static checks. Choosing whi
 
 ## Candoki catalog installation
 
-The November 28 snapshot includes the Candoki v10 website source, its pinned catalog, the matching Skill Editor companion, and the Codex Skill Finder source and marketplace package. Build instructions are in `candoki/README.md` and the plugin setup is in `candoki/docs/codex-skill-finder.md` inside the ZIP. [Companion download](https://candoki.com/downloads/candoki-skill-editor-2026-11-28.zip) · [Codex plugin download](https://candoki.com/downloads/candoki-skill-finder-marketplace-0.1.0.zip)
+The November 29 snapshot includes the Candoki v11 website source, its pinned catalog, the matching Skill Editor companion, and Codex Skill Finder 0.1.1. Build instructions are in `candoki/README.md` and the plugin setup is in `candoki/docs/codex-skill-finder.md` inside the ZIP. [Companion download](https://candoki.com/downloads/candoki-skill-editor-2026-11-29.zip) · [Codex plugin download](https://candoki.com/downloads/candoki-skill-finder-marketplace-0.1.1.zip)
 
 To start the companion, run this command with Python 3.9 or later from the extracted `skill-engine` directory.
 
@@ -33,7 +33,7 @@ Keep it running, then open a reviewed release and choose **Install on this devic
 
 The November 9, 2026 release passed 258 backend and 33 frontend checks. Desktop and mobile checks covered Agent selection, local search, previews, and preflight. An isolated run installed version A, updated to B, and restored A.
 
-The v10 candidate passed 76 Node/SQLite tests, 301 companion tests, and 13 browser acceptance groups. The official catalog's reviewed Theme Factory release installed in an isolated workspace, where Codex discovered the matching definition. Skill Finder also completed a real Codex catalog query. GitHub sign-in and moderation still need production configuration and live acceptance. Running a task with the installed Skill and verifying its output are separate checks.
+The v11 candidate passed 83 Node/SQLite tests, 26 site Python tests, and 301 companion Python tests. An isolated installation of the reviewed Theme Factory release was discovered by Codex, and Skill Finder completed a real Codex catalog query. All three outputs passed in one controlled Sort a list comparison. Codex read the pinned definition in both the published and prerelease Skill conditions. GitHub sign-in and moderation still need production configuration and live acceptance. [Published comparison](https://candoki.com/?skill=sort-a-list&version=1.0.0)
 
 ## Run locally
 
